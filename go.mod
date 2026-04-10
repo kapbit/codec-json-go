@@ -3,7 +3,7 @@ module github.com/kapbit/codec-json-go
 go 1.24.1
 
 require (
-	github.com/kapbit/codec-go v0.0.0-20260410023856-695a64fad935
+	github.com/kapbit/codec-go v0.0.0-20260410164521-d36db3b1461e
 	github.com/kapbit/kapbit-go v0.0.0-20260410022807-254265437150
 )
 

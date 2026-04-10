@@ -20,5 +20,5 @@ func NewCodec(input []reflect.Type, outcome []reflect.Type,
 	result []reflect.Type,
 ) cdc.Codec {
 	ser := NewPayloadSerializer(input, outcome, result, JSONSerializer{})
-	return cdc.NewCodec(ser)
+	return cdc.New(ser)
 }

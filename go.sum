@@ -1,5 +1,5 @@
-github.com/kapbit/codec-go v0.0.0-20260410023856-695a64fad935 h1:f2QsVTeKmyKAMapTCjUQ6MEf28TYBmGwoACkS3+OQp4=
-github.com/kapbit/codec-go v0.0.0-20260410023856-695a64fad935/go.mod h1:ix1DX50OEWjZfGq6QN5c4vR8SUwupCrNrRXrpsWVBFk=
+github.com/kapbit/codec-go v0.0.0-20260410164521-d36db3b1461e h1:u0sMiw5er9bKDB1NVkPNESw7kqVltofocUO5toECr2g=
+github.com/kapbit/codec-go v0.0.0-20260410164521-d36db3b1461e/go.mod h1:ix1DX50OEWjZfGq6QN5c4vR8SUwupCrNrRXrpsWVBFk=
 github.com/kapbit/kapbit-go v0.0.0-20260410022807-254265437150 h1:P8wEzkCJFSimA7ntzXl041s/l8wA4kEyM4sni8avO0Q=
 github.com/kapbit/kapbit-go v0.0.0-20260410022807-254265437150/go.mod h1:zPttSr8UjAvt7bvmGIcFQctvvL2pMK2DeReYG8yDM34=
 github.com/mus-format/common-go v0.0.0-20260324174526-3d8f1741b5a2 h1:oob6maWbVV+yevC1EawGOSyqcU2Cvj3ZWAF0FKoT+uU=
