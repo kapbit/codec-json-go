@@ -4,6 +4,8 @@ import (
 	"encoding/json"
 )
 
+// JSONSerializer is a wrapper around the standard encoding/json package,
+// implementing the cdc.Serializer interface.
 type JSONSerializer struct{}
 
 func (s JSONSerializer) Marshal(v any) (bs []byte, err error) {

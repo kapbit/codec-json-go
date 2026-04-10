@@ -7,12 +7,16 @@ import (
 	wfl "github.com/kapbit/kapbit-go/workflow"
 )
 
+// PayloadSerializer handles the serialization and deserialization of workflow
+// payloads (Input, Outcome, and Result) using typed serializers.
 type PayloadSerializer struct {
 	inputSer   cdc.TypedSerializer
 	outcomeSer cdc.TypedSerializer
 	resultSer  cdc.TypedSerializer
 }
 
+// NewPayloadSerializer creates a new PayloadSerializer with typed serializers
+// for each workflow component.
 func NewPayloadSerializer(input []reflect.Type, outcome []reflect.Type,
 	result []reflect.Type, ser cdc.Serializer,
 ) PayloadSerializer {
