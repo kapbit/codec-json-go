@@ -25,5 +25,5 @@ var (
 )
 
 // Create the JSON codec.
-codec := cdcjson.NewCodec(inputs, outcomes, results)
+codec := cdcjson.New(inputs, outcomes, results)
 ```

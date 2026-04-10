@@ -11,12 +11,12 @@ import (
 	cdc "github.com/kapbit/codec-go"
 )
 
-// NewCodec creates a new Codec instance that utilizes JSON for serialization.
+// NewNew creates a new Codec instance that utilizes JSON for serialization.
 //
 // It accepts slices of reflect.Type representing the expected Input, Outcome,
 // and Result types, enabling the codec to properly marshal and unmarshal
 // typed workflow data.
-func NewCodec(input []reflect.Type, outcome []reflect.Type,
+func NewNew(input []reflect.Type, outcome []reflect.Type,
 	result []reflect.Type,
 ) cdc.Codec {
 	ser := NewPayloadSerializer(input, outcome, result, JSONSerializer{})
